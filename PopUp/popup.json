@@ -2,7 +2,6 @@
   {
     "nome": "Novo horário da automação do iFood",
     "imagem": "https://raw.githubusercontent.com/f360-dev/marketplace-f360/main/PopUp/imagens/f360-FINC-2677-Ifood.jpg",
-    "link": "/v2/#/integracoes",
     "localStorageId": "finc2677HorarioAutomacaoIfood20261222",
     "categoria": "Pop-up - Novo horário da automação do iFood",
     "inicio": "2026/12/22",
@@ -11,7 +10,6 @@
     "rotasPermitidas": [
       "/conciliacao-de-cartoes"
     ],
-    "action": "click / integrações",
     "preventClient": [],
     "bloquearClientesPorCodigo": [],
     "direcionarCampanha": [
