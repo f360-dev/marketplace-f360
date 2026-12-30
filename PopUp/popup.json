@@ -1,5 +1,24 @@
 [
   {
+    "nome": "Segurança no pagamento de boletos",
+    "imagem": "https://raw.githubusercontent.com/f360-dev/marketplace-f360/main/PopUp/imagens/F360-banner-seguranca-boletos-2026.png",
+    "localStorageId": "onb692SegurancaBoletos20261230",
+    "categoria": "Pop-up - Segurança no pagamento de boletos",
+    "inicio": "2026/12/30",
+    "fim": "2027/01/04",
+    "fusoHorario": "America/Sao_Paulo",
+    "preventClient": [],
+    "bloquearClientesPorCodigo": [],
+    "direcionarCampanha": [],
+    "direcionarClientesPorCodigo": [],
+    "closeColor": "#fff",
+    "maximoExibicoes": 1,
+    "ocultarParaAdmin": false,
+    "mostrarSomenteParaAdmin": false,
+    "validarAntecipa": false,
+    "enableWhiteLabelCielo": true
+  },
+  {
     "nome": "Novo horário da automação do iFood",
     "imagem": "https://raw.githubusercontent.com/f360-dev/marketplace-f360/main/PopUp/imagens/f360-FINC-2677-Ifood.jpg",
     "localStorageId": "finc2677HorarioAutomacaoIfood20261222",
